@@ -10,7 +10,7 @@
     h1   { background-color: #2d5a27; color: white; padding: 20px;
            border-radius: 8px; text-align: center; }
     h2   { color: #3a7a32; border-left: 5px solid #3a7a32; padding-left: 10px; }
-    p    { line-height: 1.8; font-size: 16px; }
+    p    { line-height: 1.8; font-size: 16px; }o
   </style>
 </head>
 <body>
@@ -19,7 +19,137 @@
   <h2>Como funciona a germinação?</h2>
   <p>A germinação é o processo de retomada do crescimento ativo do eixo embrionário. Consiste da seqüência ordenada de atividades metabólicas, que inicia com a embebição das sementes, estabelece a retomada do desenvolvimento do embrião até a formação de uma plântula normal, depende de umidade, temperatura e oxigênio.</p>
   <h2>Técnicas de Germinação</h2>
+  <svg width="100%" viewBox="0 0 690 530" role="img" style="max-width: 690px; display: block; margin-inline: auto;">
+  <title>Ciclo de germinação da erva-mate</title>
+  <desc>Ilustração mostrando as etapas da germinação da erva-mate: semente, embebição, raiz, plântula e muda</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+    </marker>
+    <linearGradient id="soilGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B6347" stop-opacity="0.7"></stop>
+      <stop offset="100%" stop-color="#5C3D1E" stop-opacity="0.9"></stop>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e1f5ee" stop-opacity="0.4"></stop>
+      <stop offset="100%" stop-color="#e1f5ee" stop-opacity="0"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo suave -->
+  <rect x="0" y="0" width="680" height="520" fill="url(#skyGrad)" rx="0"></rect>
+
+  <!-- Título -->
+  <text class="th" x="340" y="36" text-anchor="middle" font-size="16">Ciclo de germinação da erva-mate</text>
+
+  <!-- ===== ETAPA 1: SEMENTE ===== -->
+  <!-- Solo -->
+  <rect x="30" y="310" width="110" height="40" rx="4" fill="url(#soilGrad)"></rect>
+  <!-- Semente -->
+  <ellipse cx="85" cy="295" rx="18" ry="13" fill="#c9a84c" stroke="#8B6347" stroke-width="1"></ellipse>
+  <line x1="85" y1="282" x2="85" y2="308" stroke="#8B6347" stroke-width="0.8" opacity="0.5"></line>
+  <!-- Gotas d'água -->
+  <ellipse cx="58" cy="265" rx="5" ry="8" fill="#378ADD" opacity="0.7"></ellipse>
+  <ellipse cx="72" cy="255" rx="4" ry="7" fill="#378ADD" opacity="0.5"></ellipse>
+  <ellipse cx="100" cy="260" rx="5" ry="8" fill="#378ADD" opacity="0.6"></ellipse>
+  <!-- Rótulo -->
+  <text class="ts" x="85" y="365" text-anchor="middle" fill="#5C3D1E">1. Semente</text>
+  <text class="ts" x="85" y="380" text-anchor="middle" opacity="0.7">+ embebição</text>
+
+  <!-- SETA 1→2 -->
+  <line x1="148" y1="300" x2="178" y2="300" class="arr" marker-end="url(#arrow)" stroke="#639922"></line>
+
+  <!-- ===== ETAPA 2: RAIZ PRIMÁRIA ===== -->
+  <rect x="158" y="310" width="110" height="40" rx="4" fill="url(#soilGrad)"></rect>
+  <!-- Semente aberta -->
+  <ellipse cx="213" cy="290" rx="14" ry="10" fill="#c9a84c" stroke="#8B6347" stroke-width="1"></ellipse>
+  <!-- Raiz descendendo -->
+  <path d="M213 300 Q210 320 215 340 Q218 355 213 370" fill="none" stroke="#8B6347" stroke-width="2" stroke-linecap="round"></path>
+  <path d="M215 340 Q205 350 200 360" fill="none" stroke="#8B6347" stroke-width="1.2" stroke-linecap="round"></path>
+  <path d="M215 355 Q225 362 228 370" fill="none" stroke="#8B6347" stroke-width="1" stroke-linecap="round"></path>
+  <!-- Rótulo -->
+  <text class="ts" x="213" y="395" text-anchor="middle" fill="#5C3D1E">2. Raiz</text>
+  <text class="ts" x="213" y="410" text-anchor="middle" opacity="0.7">primária</text>
+
+  <!-- SETA 2→3 -->
+  <line x1="276" y1="300" x2="306" y2="300" class="arr" marker-end="url(#arrow)" stroke="#639922"></line>
+
+  <!-- ===== ETAPA 3: HIPOCÓTILO ===== -->
+  <rect x="286" y="310" width="110" height="40" rx="4" fill="url(#soilGrad)"></rect>
+  <!-- Caule emergindo -->
+  <path d="M341 308 Q338 295 341 275 Q344 260 341 245" fill="none" stroke="#639922" stroke-width="2.5" stroke-linecap="round"></path>
+  <!-- Semente residual -->
+  <ellipse cx="341" cy="310" rx="10" ry="7" fill="#c9a84c" stroke="#8B6347" stroke-width="0.8"></ellipse>
+  <!-- Raízes -->
+  <path d="M341 318 Q335 335 330 350 Q326 360 320 368" fill="none" stroke="#8B6347" stroke-width="1.5" stroke-linecap="round"></path>
+  <path d="M341 330 Q350 345 355 358" fill="none" stroke="#8B6347" stroke-width="1.2" stroke-linecap="round"></path>
+  <!-- Cotilédones pequenos -->
+  <ellipse cx="332" cy="245" rx="12" ry="7" fill="#97C459" stroke="#639922" stroke-width="0.8" transform="rotate(-30,332,245)"></ellipse>
+  <ellipse cx="350" cy="245" rx="12" ry="7" fill="#97C459" stroke="#639922" stroke-width="0.8" transform="rotate(30,350,245)"></ellipse>
+  <!-- Rótulo -->
+  <text class="ts" x="341" y="395" text-anchor="middle" fill="#5C3D1E">3. Hipocótilo</text>
+  <text class="ts" x="341" y="410" text-anchor="middle" opacity="0.7">+ cotilédones</text>
+
+  <!-- SETA 3→4 -->
+  <line x1="404" y1="300" x2="434" y2="300" class="arr" marker-end="url(#arrow)" stroke="#639922"></line>
+
+  <!-- ===== ETAPA 4: PLÂNTULA ===== -->
+  <rect x="414" y="310" width="110" height="40" rx="4" fill="url(#soilGrad)"></rect>
+  <!-- Caule -->
+  <path d="M469 310 Q466 285 469 260 Q472 240 469 210" fill="none" stroke="#3B6D11" stroke-width="2.5" stroke-linecap="round"></path>
+  <!-- Raízes ramificadas -->
+  <path d="M469 320 Q460 340 453 358 Q448 370 440 378" fill="none" stroke="#8B6347" stroke-width="1.5" stroke-linecap="round"></path>
+  <path d="M469 335 Q479 355 484 368" fill="none" stroke="#8B6347" stroke-width="1.2" stroke-linecap="round"></path>
+  <path d="M463 350 Q455 362 450 372" fill="none" stroke="#8B6347" stroke-width="1" stroke-linecap="round"></path>
+  <!-- Folhas primárias -->
+  <path d="M469 260 Q449 245 442 228 Q455 228 469 240Z" fill="#97C459" stroke="#3B6D11" stroke-width="0.8"></path>
+  <path d="M469 260 Q489 245 496 228 Q483 228 469 240Z" fill="#97C459" stroke="#3B6D11" stroke-width="0.8"></path>
+  <!-- Folha nova no topo -->
+  <ellipse cx="469" cy="207" rx="9" ry="6" fill="#C0DD97" stroke="#639922" stroke-width="0.8"></ellipse>
+  <!-- Rótulo -->
+  <text class="ts" x="469" y="395" text-anchor="middle" fill="#5C3D1E">4. Plântula</text>
+  <text class="ts" x="469" y="410" text-anchor="middle" opacity="0.7">folhas reais</text>
+
+  <!-- SETA 4→5 -->
+  <line x1="532" y1="300" x2="558" y2="300" class="arr" marker-end="url(#arrow)" stroke="#639922"></line>
+
+  <!-- ===== ETAPA 5: MUDA ===== -->
+  <rect x="540" y="310" width="110" height="40" rx="4" fill="url(#soilGrad)"></rect>
+  <!-- Caule mais robusto -->
+  <path d="M595 310 Q592 280 595 250 Q598 225 595 190" fill="none" stroke="#27500A" stroke-width="3" stroke-linecap="round"></path>
+  <!-- Raízes densas -->
+  <path d="M595 318 Q583 342 576 362 Q570 374 562 384" fill="none" stroke="#8B6347" stroke-width="1.8" stroke-linecap="round"></path>
+  <path d="M595 330 Q607 352 614 366 Q620 374 626 382" fill="none" stroke="#8B6347" stroke-width="1.5" stroke-linecap="round"></path>
+  <path d="M585 348 Q576 360 570 372" fill="none" stroke="#8B6347" stroke-width="1" stroke-linecap="round"></path>
+  <path d="M604 345 Q614 360 618 372" fill="none" stroke="#8B6347" stroke-width="1" stroke-linecap="round"></path>
+  <!-- Folhas erva-mate (serrilhadas, elípticas) -->
+  <path d="M595 250 Q568 235 558 215 Q575 210 595 228Z" fill="#639922" stroke="#27500A" stroke-width="0.8"></path>
+  <path d="M595 250 Q622 235 632 215 Q615 210 595 228Z" fill="#639922" stroke="#27500A" stroke-width="0.8"></path>
+  <path d="M595 220 Q572 204 565 184 Q582 182 595 200Z" fill="#7ab830" stroke="#27500A" stroke-width="0.8"></path>
+  <path d="M595 220 Q618 204 625 184 Q608 182 595 200Z" fill="#7ab830" stroke="#27500A" stroke-width="0.8"></path>
+  <!-- Folha topo -->
+  <ellipse cx="595" cy="187" rx="10" ry="7" fill="#C0DD97" stroke="#639922" stroke-width="0.8"></ellipse>
+  <!-- Rótulo -->
+  <text class="ts" x="595" y="395" text-anchor="middle" fill="#5C3D1E">5. Muda</text>
+  <text class="ts" x="595" y="410" text-anchor="middle" opacity="0.7">erva-mate</text>
+
+  <!-- === LEGENDA / INFO === -->
+  <rect x="30" y="430" width="620" height="72" rx="8" fill="#EAF3DE" stroke="#C0DD97" stroke-width="0.8"></rect>
+  <text class="ts" x="44" y="452" fill="#3B6D11" font-size="12">Condições ideais de germinação:</text>
+  <!-- Ícones simplificados como formas -->
+  <ellipse cx="54" cy="472" rx="8" ry="8" fill="#378ADD" opacity="0.7"></ellipse>
+  <text class="ts" x="68" y="476" fill="#27500A">Umidade constante</text>
+  <rect x="180" y="464" width="14" height="14" rx="3" fill="#EF9F27" opacity="0.8"></rect>
+  <text class="ts" x="200" y="476" fill="#27500A">Temperatura 20–28 °C</text>
+  <ellipse cx="354" cy="471" rx="8" ry="5" fill="#97C459"></ellipse>
+  <text class="ts" x="368" y="476" fill="#27500A">Solo aluvial rico em M.O.</text>
+  <ellipse cx="514" cy="471" rx="6" ry="9" fill="#85B7EB" opacity="0.7"></ellipse>
+  <text class="ts" x="526" y="476" fill="#27500A">Oxigênio</text>
+  <text class="ts" x="340" y="493" text-anchor="middle" fill="#639922" opacity="0.85">Germinação média: ~11,68 dias em solo aluvial (taxa de 95,56%)</text>
+</svg>
   <p>A conservação de sementes de orquídeas representa um desafio fundamental para a manutenção da diversidade genética e ampliar a preservação ex situ dessas espécies, devido à sua sensibilidade à umidade, baixa reserva energética e rápida deterioração fisiológica, dada sua relevância ecológica e econômica</p>
+  <h2>O uso do kit de Germinação e como pode ajudar</h2>
+  <p>Um kit de germinação é um conjunto prático projetado para criar o microclima perfeito para o desenvolvimento de sementes e mudas. Ele acelera o processo de brotação e reduz o estresse do transplante. Os kits geralmente incluem bandejas celulares, cúpulas de umidade e substratos adequados.</p>
   <h2>Melhores Substratos para Plantio</h2>
   <p>Os melhores substratos para plantio são leves, aerados, com boa drenagem e ricos em matéria orgânica, essenciais para o desenvolvimento saudável das raízes. Componentes ideais incluem fibra de coco, turfa, perlita, casca de arroz carbonizada e húmus de minhoca. Marcas como Carolina Soil, Terral e Forth são muito bem recomendadas no mercado brasileiro.
   Ex:Terra Vegetal: Base rica em matéria orgânica e nutrientes, mas deve ser misturada para não compactar.
